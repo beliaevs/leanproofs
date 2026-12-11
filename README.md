@@ -11,3 +11,6 @@ There are solutions of homework problems from 2026 NMU course
 ## Course repo
 
 [git repo](https://github.com/smirnov-in/lean-ium-fall-2026)
+
+## Can I commit with updated token?
+
